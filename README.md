@@ -4,47 +4,47 @@
 
 This repository is the RTOS resource index for Geehy MCUs. It only provides jump links and does not duplicate source code from the SDK repositories or upstream repositories.
 
-Version numbers were checked against the public default branches on 2026-12-29. Each of the three forked repositories also lists its source link.
+Version numbers were checked against the public default branches on 2026-12-29. RT-Thread Nano example directories were checked against each SDK default branch on 2026-12-30. The FreeRTOS and Zephyr forked repositories also list their source links.
 
 ## RT-Thread full edition
 
-The organization repository [GeehySemi/geehy_rt-thread](https://github.com/GeehySemi/geehy_rt-thread) comes from [RT-Thread/rt-thread](https://github.com/RT-Thread/rt-thread). The current kernel version is 5.4.0, and the latest official release is `v5.3.0`.
+The organization repository is [GeehySemi/geehy_rt-thread](https://github.com/GeehySemi/geehy_rt-thread). The current kernel version is 5.4.0, and the latest official release is `v5.3.0`.
 
-Main entry: [bsp/apm32](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32). Source: [bsp/apm32 in RT-Thread/rt-thread](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32).
+Main entry: [bsp/apm32](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32).
 
-| MCU series | Evaluation board | Geehy SDK | RT-Thread | Repository |
+| MCU series | Evaluation board | Library version | RT-Thread | Repository |
 | --- | --- | --- | --- | --- |
-| APM32F0xx | APM32F030R8-MINI | APM32F0xx_SDK V1.7.0 | 5.4.0 | [bsp/apm32/apm32f030r8-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f030r8-miniboard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f030r8-miniboard) |
-| APM32F0xx | APM32F051R8-EVAL | APM32F0xx_SDK V1.7.0 | 5.4.0 | [bsp/apm32/apm32f051r8-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f051r8-evalboard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f051r8-evalboard) |
-| APM32F0xx | APM32F072VB-MINI | APM32F0xx_SDK V1.7.0 | 5.4.0 | [bsp/apm32/apm32f072vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f072vb-miniboard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f072vb-miniboard) |
-| APM32F0xx | APM32F091VC-MINI | APM32F0xx_SDK V1.7.0 | 5.4.0 | [bsp/apm32/apm32f091vc-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f091vc-miniboard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f091vc-miniboard) |
-| APM32F10x | APM32F103ZE-MINI | APM32F10x_SDK V1.8 | 5.4.0 | [bsp/apm32/apm32f103xe-minibroard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f103xe-minibroard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f103xe-minibroard) |
-| APM32F10x | APM32F103VB-MINI | APM32F10x_SDK V1.8 | 5.4.0 | [bsp/apm32/apm32f103vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f103vb-miniboard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f103vb-miniboard) |
-| APM32F10x | APM32F107VC-EVAL | APM32F10x_SDK V1.8 | 5.4.0 | [bsp/apm32/apm32f107vc-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f107vc-evalboard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f107vc-evalboard) |
-| APM32E10x | APM32E103ZE-EVAL | APM32E10x_SDK V1.2 | 5.4.0 | [bsp/apm32/apm32e103ze-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32e103ze-evalboard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32e103ze-evalboard) |
-| APM32E10x | APM32E103ZE-Tiny | APM32E10x_SDK V1.2 | 5.4.0 | [bsp/apm32/apm32e103ze-tinyboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32e103ze-tinyboard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32e103ze-tinyboard) |
-| APM32S10x | APM32S103VB-MINI | Library header V1.0.1; the BSP does not state an SDK package version | 5.4.0 | [bsp/apm32/apm32s103vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32s103vb-miniboard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32s103vb-miniboard) |
-| APM32F4xx | APM32F407IG-MINI | APM32F4xx_SDK V1.2.0 | 5.4.0 | [bsp/apm32/apm32f407ig-minibroard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f407ig-minibroard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f407ig-minibroard) |
-| APM32F4xx | APM32F407ZG-EVAL | APM32F4xx_SDK V1.2.0 | 5.4.0 | [bsp/apm32/apm32f407zg-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f407zg-evalboard), source [same directory](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f407zg-evalboard) |
+| APM32F0xx | APM32F030R8-MINI | V1.0.3 | 5.4.0 | [bsp/apm32/apm32f030r8-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f030r8-miniboard) |
+| APM32F0xx | APM32F051R8-EVAL | V1.0.3 | 5.4.0 | [bsp/apm32/apm32f051r8-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f051r8-evalboard) |
+| APM32F0xx | APM32F072VB-MINI | V1.0.3 | 5.4.0 | [bsp/apm32/apm32f072vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f072vb-miniboard) |
+| APM32F0xx | APM32F091VC-MINI | V1.0.3 | 5.4.0 | [bsp/apm32/apm32f091vc-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f091vc-miniboard) |
+| APM32F10x | APM32F103ZE-MINI | V1.0.4 | 5.4.0 | [bsp/apm32/apm32f103xe-minibroard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f103xe-minibroard) |
+| APM32F10x | APM32F103VB-MINI | V1.0.4 | 5.4.0 | [bsp/apm32/apm32f103vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f103vb-miniboard) |
+| APM32F10x | APM32F107VC-EVAL | V1.0.4 | 5.4.0 | [bsp/apm32/apm32f107vc-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f107vc-evalboard) |
+| APM32E10x | APM32E103ZE-EVAL | V1.0.2 | 5.4.0 | [bsp/apm32/apm32e103ze-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32e103ze-evalboard) |
+| APM32E10x | APM32E103ZE-Tiny | V1.0.2 | 5.4.0 | [bsp/apm32/apm32e103ze-tinyboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32e103ze-tinyboard) |
+| APM32S10x | APM32S103VB-MINI | V1.0.1 | 5.4.0 | [bsp/apm32/apm32s103vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32s103vb-miniboard) |
+| APM32F4xx | APM32F407IG-MINI | V1.0.2 | 5.4.0 | [bsp/apm32/apm32f407ig-minibroard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f407ig-minibroard) |
+| APM32F4xx | APM32F407ZG-EVAL | V1.0.2 | 5.4.0 | [bsp/apm32/apm32f407zg-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f407zg-evalboard) |
 
-The SDK versions in the table above were checked against the actual library files in `bsp/apm32/libraries`. They differ from the current Geehy SDK repository versions.
+The library versions in the table above are taken from the `@version` field of each series device header in `bsp/apm32/libraries`.
 
 ## RT-Thread Nano
 
-This phase does not create a separate Nano repository. The directories, archives, and pack listed below are all version 3.1.5.
+This phase does not create a separate Nano repository. The examples listed below are all version 3.1.5. The repository column points to the example directories.
 
 | MCU series | Geehy SDK | RT-Thread Nano | Repository |
 | --- | --- | --- | --- |
-| APM32F10x | APM32F10x_SDK V2.0.1 | 3.1.5 | [Middlewares/RTThread/rtthread-nano-master](https://github.com/GeehySemi/APM32F10x_SDK/tree/main/Middlewares/RTThread/rtthread-nano-master) |
-| APM32F4xx | APM32F4xx_SDK V1.5.4 | 3.1.5 | [Middlewares/RTThread/rtthread-nano-master](https://github.com/GeehySemi/APM32F4xx_SDK/tree/main/Middlewares/RTThread/rtthread-nano-master) |
-| APM32E10x | APM32E10x_SDK V1.3.3 | 3.1.5 | [Middlewares/RTThread/rtthread-nano-master](https://github.com/GeehySemi/APM32E10x_SDK/tree/main/Middlewares/RTThread/rtthread-nano-master) |
-| APM32F445, APM32F446 | APM32F445_446_SDK V1.0.0 | 3.1.5 | [Middlewares/RT-Thread/rtthread-nano-master](https://github.com/GeehySemi/APM32F445_446_SDK/tree/main/Middlewares/RT-Thread/rtthread-nano-master) |
-| APM32F00x | APM32F00x_SDK V1.5.2 | 3.1.5 | [Middlewares/RealThread/rtthread-nano-master.zip](https://github.com/GeehySemi/APM32F00x_SDK/blob/main/Middlewares/RealThread/rtthread-nano-master.zip) |
-| APM32E030 | APM32E030_SDK V1.0.5 | 3.1.5 | [Middlewares/RealThread/rtthread-nano-master.zip](https://github.com/GeehySemi/APM32E030_SDK/blob/main/Middlewares/RealThread/rtthread-nano-master.zip) |
-| APM32F465 | APM32F465_SDK V1.0.0 | 3.1.5 | [Middlewares/RealThread/rtthread-nano-master.zip](https://github.com/GeehySemi/APM32F465_SDK/blob/main/Middlewares/RealThread/rtthread-nano-master.zip) |
-| APM32F0xx | APM32F0xx_SDK V1.8.7 | 3.1.5 | [Middlewares/RealThread/RealThread.RT-Thread.3.1.5.pack](https://github.com/GeehySemi/APM32F0xx_SDK/blob/main/Middlewares/RealThread/RealThread.RT-Thread.3.1.5.pack) |
+| APM32F10x | APM32F10x_SDK V2.0.1 | 3.1.5 | [Examples/Board_APM32F103_Mini/RTOS/RT-thread](https://github.com/GeehySemi/APM32F10x_SDK/tree/main/Examples/Board_APM32F103_Mini/RTOS/RT-thread) |
+| APM32F4xx | APM32F4xx_SDK V1.5.4 | 3.1.5 | [Examples/Board_APM32F407_Mini/RTOS/RT-thread](https://github.com/GeehySemi/APM32F4xx_SDK/tree/main/Examples/Board_APM32F407_Mini/RTOS/RT-thread); [Examples/Board_APM32F407_Tiny/RTOS/RT-thread](https://github.com/GeehySemi/APM32F4xx_SDK/tree/main/Examples/Board_APM32F407_Tiny/RTOS/RT-thread); [Examples/Board_APM32F411_Tiny/RTOS/RT-thread](https://github.com/GeehySemi/APM32F4xx_SDK/tree/main/Examples/Board_APM32F411_Tiny/RTOS/RT-thread) |
+| APM32E10x | APM32E10x_SDK V1.3.3 | 3.1.5 | [Examples/Board_APM32E103_MINI/RTOS/RT-thread](https://github.com/GeehySemi/APM32E10x_SDK/tree/main/Examples/Board_APM32E103_MINI/RTOS/RT-thread) |
+| APM32F445, APM32F446 | APM32F445_446_SDK V1.0.0 | 3.1.5 | [Examples/Board_APM32F445_Eval/RTOS/RT-Thread](https://github.com/GeehySemi/APM32F445_446_SDK/tree/main/Examples/Board_APM32F445_Eval/RTOS/RT-Thread); [Examples/Board_APM32F446_Eval/RTOS/RT-Thread](https://github.com/GeehySemi/APM32F445_446_SDK/tree/main/Examples/Board_APM32F446_Eval/RTOS/RT-Thread) |
+| APM32F00x | APM32F00x_SDK V1.5.2 | 3.1.5 | [Examples/Board_APM32F003_Mini/RTOS/RT-Thread](https://github.com/GeehySemi/APM32F00x_SDK/tree/main/Examples/Board_APM32F003_Mini/RTOS/RT-Thread) |
+| APM32E030 | APM32E030_SDK V1.0.5 | 3.1.5 | [Examples/BOARD_APM32E030_EVB/RTOS/RT-Thread](https://github.com/GeehySemi/APM32E030_SDK/tree/main/Examples/BOARD_APM32E030_EVB/RTOS/RT-Thread); [Examples/BOARD_APM32E030_TINY/RTOS/RT-Thread](https://github.com/GeehySemi/APM32E030_SDK/tree/main/Examples/BOARD_APM32E030_TINY/RTOS/RT-Thread) |
+| APM32F465 | APM32F465_SDK V1.0.0 | 3.1.5 | [Examples/RTOS/RT-thread](https://github.com/GeehySemi/APM32F465_SDK/tree/main/Examples/RTOS/RT-thread) |
+| APM32F0xx | APM32F0xx_SDK V1.8.7 | 3.1.5 | [Examples/RTOS/RT-Thread](https://github.com/GeehySemi/APM32F0xx_SDK/tree/main/Examples/RTOS/RT-Thread) |
 
-Nano in `APM32F00x_SDK`, `APM32E030_SDK`, and `APM32F465_SDK` is a zip archive. Nano in `APM32F0xx_SDK` is a CMSIS-Pack, not a source directory.
+The Nano kernel in `APM32F00x_SDK`, `APM32E030_SDK`, and `APM32F465_SDK` is a zip archive. The Nano kernel in `APM32F0xx_SDK` is a CMSIS-Pack. Navigation links point to the example directories in the table above. Some examples require extracting the corresponding kernel archive before they can run.
 
 ## FreeRTOS
 
@@ -96,47 +96,47 @@ For more MCU software resources, visit [GeehySemi](https://github.com/GeehySemi)
 
 本仓库是 Geehy MCU 的 RTOS 资源导航页。这里只提供跳转链接，不重复存放各 SDK 或上游仓库中的源码。
 
-版本号按 2026-12-29 公开默认分支核对。三个 fork 仓同时给出来源链接。
+版本号按 2026-12-29 公开默认分支核对。RT-Thread Nano 例程目录按 2026-12-30 各 SDK 默认分支核对。FreeRTOS 与 Zephyr 的 fork 仓同时给出来源链接。
 
 ## RT-Thread 完整版
 
-组织仓 [GeehySemi/geehy_rt-thread](https://github.com/GeehySemi/geehy_rt-thread) 来源于 [RT-Thread/rt-thread](https://github.com/RT-Thread/rt-thread)。当前内核版本为 5.4.0，最新正式发布为 `v5.3.0`。
+组织仓为 [GeehySemi/geehy_rt-thread](https://github.com/GeehySemi/geehy_rt-thread)。当前内核版本为 5.4.0，最新正式发布为 `v5.3.0`。
 
-总入口：[bsp/apm32](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32)。来源：[RT-Thread/rt-thread 的 bsp/apm32](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32)。
+总入口：[bsp/apm32](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32)。
 
-| MCU 系列 | 评估板 | Geehy SDK | RT-Thread | 仓库 |
+| MCU 系列 | 评估板 | 库版本 | RT-Thread | 仓库 |
 | --- | --- | --- | --- | --- |
-| APM32F0xx | APM32F030R8-MINI | APM32F0xx_SDK V1.7.0 | 5.4.0 | [bsp/apm32/apm32f030r8-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f030r8-miniboard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f030r8-miniboard) |
-| APM32F0xx | APM32F051R8-EVAL | APM32F0xx_SDK V1.7.0 | 5.4.0 | [bsp/apm32/apm32f051r8-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f051r8-evalboard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f051r8-evalboard) |
-| APM32F0xx | APM32F072VB-MINI | APM32F0xx_SDK V1.7.0 | 5.4.0 | [bsp/apm32/apm32f072vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f072vb-miniboard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f072vb-miniboard) |
-| APM32F0xx | APM32F091VC-MINI | APM32F0xx_SDK V1.7.0 | 5.4.0 | [bsp/apm32/apm32f091vc-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f091vc-miniboard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f091vc-miniboard) |
-| APM32F10x | APM32F103ZE-MINI | APM32F10x_SDK V1.8 | 5.4.0 | [bsp/apm32/apm32f103xe-minibroard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f103xe-minibroard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f103xe-minibroard) |
-| APM32F10x | APM32F103VB-MINI | APM32F10x_SDK V1.8 | 5.4.0 | [bsp/apm32/apm32f103vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f103vb-miniboard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f103vb-miniboard) |
-| APM32F10x | APM32F107VC-EVAL | APM32F10x_SDK V1.8 | 5.4.0 | [bsp/apm32/apm32f107vc-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f107vc-evalboard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f107vc-evalboard) |
-| APM32E10x | APM32E103ZE-EVAL | APM32E10x_SDK V1.2 | 5.4.0 | [bsp/apm32/apm32e103ze-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32e103ze-evalboard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32e103ze-evalboard) |
-| APM32E10x | APM32E103ZE-Tiny | APM32E10x_SDK V1.2 | 5.4.0 | [bsp/apm32/apm32e103ze-tinyboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32e103ze-tinyboard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32e103ze-tinyboard) |
-| APM32S10x | APM32S103VB-MINI | 库头 V1.0.1，BSP 未写 SDK 包版本 | 5.4.0 | [bsp/apm32/apm32s103vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32s103vb-miniboard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32s103vb-miniboard) |
-| APM32F4xx | APM32F407IG-MINI | APM32F4xx_SDK V1.2.0 | 5.4.0 | [bsp/apm32/apm32f407ig-minibroard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f407ig-minibroard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f407ig-minibroard) |
-| APM32F4xx | APM32F407ZG-EVAL | APM32F4xx_SDK V1.2.0 | 5.4.0 | [bsp/apm32/apm32f407zg-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f407zg-evalboard)，来源 [同名目录](https://github.com/RT-Thread/rt-thread/tree/master/bsp/apm32/apm32f407zg-evalboard) |
+| APM32F0xx | APM32F030R8-MINI | V1.0.3 | 5.4.0 | [bsp/apm32/apm32f030r8-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f030r8-miniboard) |
+| APM32F0xx | APM32F051R8-EVAL | V1.0.3 | 5.4.0 | [bsp/apm32/apm32f051r8-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f051r8-evalboard) |
+| APM32F0xx | APM32F072VB-MINI | V1.0.3 | 5.4.0 | [bsp/apm32/apm32f072vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f072vb-miniboard) |
+| APM32F0xx | APM32F091VC-MINI | V1.0.3 | 5.4.0 | [bsp/apm32/apm32f091vc-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f091vc-miniboard) |
+| APM32F10x | APM32F103ZE-MINI | V1.0.4 | 5.4.0 | [bsp/apm32/apm32f103xe-minibroard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f103xe-minibroard) |
+| APM32F10x | APM32F103VB-MINI | V1.0.4 | 5.4.0 | [bsp/apm32/apm32f103vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f103vb-miniboard) |
+| APM32F10x | APM32F107VC-EVAL | V1.0.4 | 5.4.0 | [bsp/apm32/apm32f107vc-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f107vc-evalboard) |
+| APM32E10x | APM32E103ZE-EVAL | V1.0.2 | 5.4.0 | [bsp/apm32/apm32e103ze-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32e103ze-evalboard) |
+| APM32E10x | APM32E103ZE-Tiny | V1.0.2 | 5.4.0 | [bsp/apm32/apm32e103ze-tinyboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32e103ze-tinyboard) |
+| APM32S10x | APM32S103VB-MINI | V1.0.1 | 5.4.0 | [bsp/apm32/apm32s103vb-miniboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32s103vb-miniboard) |
+| APM32F4xx | APM32F407IG-MINI | V1.0.2 | 5.4.0 | [bsp/apm32/apm32f407ig-minibroard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f407ig-minibroard) |
+| APM32F4xx | APM32F407ZG-EVAL | V1.0.2 | 5.4.0 | [bsp/apm32/apm32f407zg-evalboard](https://github.com/GeehySemi/geehy_rt-thread/tree/master/bsp/apm32/apm32f407zg-evalboard) |
 
-上表 SDK 版本按 `bsp/apm32/libraries` 内实际库文件核对，与 Geehy 当前 SDK 仓库版本不同。
+上表库版本按 `bsp/apm32/libraries` 内各系列器件头文件 `@version` 填写。
 
 ## RT-Thread Nano
 
-本期不另建 Nano 仓库。下列目录、压缩包和 pack 均为 3.1.5。
+本期不另建 Nano 仓库。下列例程均为 3.1.5。仓库列指向例程所在目录。
 
 | MCU 系列 | Geehy SDK | RT-Thread Nano | 仓库 |
 | --- | --- | --- | --- |
-| APM32F10x | APM32F10x_SDK V2.0.1 | 3.1.5 | [Middlewares/RTThread/rtthread-nano-master](https://github.com/GeehySemi/APM32F10x_SDK/tree/main/Middlewares/RTThread/rtthread-nano-master) |
-| APM32F4xx | APM32F4xx_SDK V1.5.4 | 3.1.5 | [Middlewares/RTThread/rtthread-nano-master](https://github.com/GeehySemi/APM32F4xx_SDK/tree/main/Middlewares/RTThread/rtthread-nano-master) |
-| APM32E10x | APM32E10x_SDK V1.3.3 | 3.1.5 | [Middlewares/RTThread/rtthread-nano-master](https://github.com/GeehySemi/APM32E10x_SDK/tree/main/Middlewares/RTThread/rtthread-nano-master) |
-| APM32F445、APM32F446 | APM32F445_446_SDK V1.0.0 | 3.1.5 | [Middlewares/RT-Thread/rtthread-nano-master](https://github.com/GeehySemi/APM32F445_446_SDK/tree/main/Middlewares/RT-Thread/rtthread-nano-master) |
-| APM32F00x | APM32F00x_SDK V1.5.2 | 3.1.5 | [Middlewares/RealThread/rtthread-nano-master.zip](https://github.com/GeehySemi/APM32F00x_SDK/blob/main/Middlewares/RealThread/rtthread-nano-master.zip) |
-| APM32E030 | APM32E030_SDK V1.0.5 | 3.1.5 | [Middlewares/RealThread/rtthread-nano-master.zip](https://github.com/GeehySemi/APM32E030_SDK/blob/main/Middlewares/RealThread/rtthread-nano-master.zip) |
-| APM32F465 | APM32F465_SDK V1.0.0 | 3.1.5 | [Middlewares/RealThread/rtthread-nano-master.zip](https://github.com/GeehySemi/APM32F465_SDK/blob/main/Middlewares/RealThread/rtthread-nano-master.zip) |
-| APM32F0xx | APM32F0xx_SDK V1.8.7 | 3.1.5 | [Middlewares/RealThread/RealThread.RT-Thread.3.1.5.pack](https://github.com/GeehySemi/APM32F0xx_SDK/blob/main/Middlewares/RealThread/RealThread.RT-Thread.3.1.5.pack) |
+| APM32F10x | APM32F10x_SDK V2.0.1 | 3.1.5 | [Examples/Board_APM32F103_Mini/RTOS/RT-thread](https://github.com/GeehySemi/APM32F10x_SDK/tree/main/Examples/Board_APM32F103_Mini/RTOS/RT-thread) |
+| APM32F4xx | APM32F4xx_SDK V1.5.4 | 3.1.5 | [Examples/Board_APM32F407_Mini/RTOS/RT-thread](https://github.com/GeehySemi/APM32F4xx_SDK/tree/main/Examples/Board_APM32F407_Mini/RTOS/RT-thread)；[Examples/Board_APM32F407_Tiny/RTOS/RT-thread](https://github.com/GeehySemi/APM32F4xx_SDK/tree/main/Examples/Board_APM32F407_Tiny/RTOS/RT-thread)；[Examples/Board_APM32F411_Tiny/RTOS/RT-thread](https://github.com/GeehySemi/APM32F4xx_SDK/tree/main/Examples/Board_APM32F411_Tiny/RTOS/RT-thread) |
+| APM32E10x | APM32E10x_SDK V1.3.3 | 3.1.5 | [Examples/Board_APM32E103_MINI/RTOS/RT-thread](https://github.com/GeehySemi/APM32E10x_SDK/tree/main/Examples/Board_APM32E103_MINI/RTOS/RT-thread) |
+| APM32F445、APM32F446 | APM32F445_446_SDK V1.0.0 | 3.1.5 | [Examples/Board_APM32F445_Eval/RTOS/RT-Thread](https://github.com/GeehySemi/APM32F445_446_SDK/tree/main/Examples/Board_APM32F445_Eval/RTOS/RT-Thread)；[Examples/Board_APM32F446_Eval/RTOS/RT-Thread](https://github.com/GeehySemi/APM32F445_446_SDK/tree/main/Examples/Board_APM32F446_Eval/RTOS/RT-Thread) |
+| APM32F00x | APM32F00x_SDK V1.5.2 | 3.1.5 | [Examples/Board_APM32F003_Mini/RTOS/RT-Thread](https://github.com/GeehySemi/APM32F00x_SDK/tree/main/Examples/Board_APM32F003_Mini/RTOS/RT-Thread) |
+| APM32E030 | APM32E030_SDK V1.0.5 | 3.1.5 | [Examples/BOARD_APM32E030_EVB/RTOS/RT-Thread](https://github.com/GeehySemi/APM32E030_SDK/tree/main/Examples/BOARD_APM32E030_EVB/RTOS/RT-Thread)；[Examples/BOARD_APM32E030_TINY/RTOS/RT-Thread](https://github.com/GeehySemi/APM32E030_SDK/tree/main/Examples/BOARD_APM32E030_TINY/RTOS/RT-Thread) |
+| APM32F465 | APM32F465_SDK V1.0.0 | 3.1.5 | [Examples/RTOS/RT-thread](https://github.com/GeehySemi/APM32F465_SDK/tree/main/Examples/RTOS/RT-thread) |
+| APM32F0xx | APM32F0xx_SDK V1.8.7 | 3.1.5 | [Examples/RTOS/RT-Thread](https://github.com/GeehySemi/APM32F0xx_SDK/tree/main/Examples/RTOS/RT-Thread) |
 
-`APM32F00x_SDK`、`APM32E030_SDK` 和 `APM32F465_SDK` 中的 Nano 是压缩包。`APM32F0xx_SDK` 中的 Nano 是 CMSIS-Pack，不是源码目录。
+`APM32F00x_SDK`、`APM32E030_SDK` 和 `APM32F465_SDK` 的 Nano 内核是压缩包。`APM32F0xx_SDK` 的 Nano 内核是 CMSIS-Pack。导航链到上表例程目录。部分例程运行前须先解压对应内核压缩包。
 
 ## FreeRTOS
 
